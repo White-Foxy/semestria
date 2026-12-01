@@ -194,7 +194,7 @@ public static class LegalTexts
         besonderen Kategorien personenbezogener Daten.
 
         9. KONTAKT
-        Bei Fragen: github.com/Elias-Phy-Ja/semestria/issues
+        Bei Fragen: github.com/White-Foxy/semestria/issues
 
         10. ÄNDERUNGEN
         Bei wesentlichen Änderungen zeigt die App beim nächsten Start die neue

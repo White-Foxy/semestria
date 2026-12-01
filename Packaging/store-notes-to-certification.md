@@ -46,7 +46,7 @@ Ueber **+ New credential**:
 | Spalte | Wert |
 |---|---|
 | Name | `Test feed URL` |
-| Value | `https://raw.githubusercontent.com/Elias-Phy-Ja/semestria/main/SchulnetzSync.Tests/Fixtures/sample-feed.ics` |
+| Value | `https://raw.githubusercontent.com/White-Foxy/semestria/main/SchulnetzSync.Tests/Fixtures/sample-feed.ics` |
 
 Weist auch dieses Feld die URL ab: `https://` weglassen und in den Namen
 schreiben.

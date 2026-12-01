@@ -50,7 +50,7 @@ public static class AppConstants
     public const int LegalVersion = 2;
 
     /// <summary>Where feedback and bug reports go.</summary>
-    public const string GitHubUrl = "https://github.com/Elias-Phy-Ja/semestria";
+    public const string GitHubUrl = "https://github.com/White-Foxy/semestria";
 
     /// <summary>Dashboard of the Synapkey web app, linked from the sidebar.</summary>
     public const string SynapkeyDashboardUrl = "https://synapkey.ch/dashboard.html";
